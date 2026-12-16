@@ -1,0 +1,10 @@
+# Versions are intentionally unpinned; pin them after you confirm a working environment.
+torch
+segmentation-models-pytorch
+rasterio
+numpy
+pandas
+scipy
+matplotlib
+ipython
+jupyter
